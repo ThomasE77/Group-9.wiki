@@ -1,0 +1,3 @@
+Do you often have discussion or meetings? Did you document your meeting minutes?
+Create a wiki page named "Meeting" and document your meeting on that page of your
+repo. (At least one meeting per week is requried for full credit)
