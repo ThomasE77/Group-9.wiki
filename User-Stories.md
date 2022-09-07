@@ -1,7 +1,7 @@
-- URL routing
-- Template setup
-- Static files
-- Profile Model
+01 URL routing - Basic setup for the webpage and its link
+02 Template setup - The basic setup for the website
+03 Static files - Front-end set up for the webpage 
+04 Profile Model - 
 - Signup
 - Sign in and logout
 - Account settings
