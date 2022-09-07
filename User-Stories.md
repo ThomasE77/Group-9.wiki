@@ -1,1 +1,16 @@
-User stories page.
+- URL routing
+- Template setup
+- Static files
+- Profile Model
+- Signup
+- Sign in and logout
+- Account settings
+- Uploading posts
+- Post feed
+- Like post
+- Profile Page
+- Follow and Unfollow User
+- Post feed updated
+- Download images
+- Search user
+- User suggestions
