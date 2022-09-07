@@ -4,3 +4,6 @@ repo. (At least one meeting per week is required for full credit)
 
 8/31/2022 (30 minutes)
 We discussed the SRS and set up the basic features on our repository.
+
+9/7/2022  (
+Assessing requirements and features to fill template. 
