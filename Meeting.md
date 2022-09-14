@@ -5,8 +5,8 @@ repo. (At least one meeting per week is required for full credit)
 8/31/2022 (30 minutes)
 We discussed the SRS and set up the basic features on our repository. Thomas, Dylan, LaMaya
 
-9/7/2022  (60 mintues)
+9/7/2022  (60 minutes)
 Assessing requirements and features to fill template. Thomas, Dylan, LaMaya, Shawqi
 
-9/14/2022 ()
+9/14/2022 (60 minutes) 
 Finishing SRS document from sprint 1 and begin discussing requirements to sprint 2. Thomas, Dylan, LaMaya, Shawqi
