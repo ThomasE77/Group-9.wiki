@@ -9,4 +9,4 @@ We discussed the SRS and set up the basic features on our repository. Thomas, Dy
 Assessing requirements and features to fill template. Thomas, Dylan, LaMaya, Shawqi
 
 9/14/2022 ()
-Finishing SRC document from sprint 1 and begin discussing requirements to sprint 2 
+Finishing SRS document from sprint 1 and begin discussing requirements to sprint 2 
