@@ -10,3 +10,6 @@ Assessing requirements and features to fill template. Thomas, Dylan, LaMaya, Sha
 
 9/14/2022 (60 minutes) 
 Finishing SRS document from sprint 1 and begin discussing requirements to sprint 2. Thomas, Dylan, LaMaya, Shawqi
+
+9/21/2022 (45 minutes)
+Setup basic structure and design classes, sprint 2. Thomas, Dylan
