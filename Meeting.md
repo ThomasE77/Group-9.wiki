@@ -13,3 +13,6 @@ Finishing SRS document from sprint 1 and begin discussing requirements to sprint
 
 9/21/2022 (45 minutes)
 Setup basic structure and design classes, sprint 2. Thomas, Dylan
+
+9/28/2022 (75 minutes)
+install and begin static file setup, sprint 2. Thomas, Dylan, LaMaya, Shawqi
