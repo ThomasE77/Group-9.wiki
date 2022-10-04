@@ -16,3 +16,9 @@ Setup basic structure and design classes, sprint 2. Thomas, Dylan
 
 9/28/2022 (75 minutes)
 install and begin static file setup, sprint 2. Thomas, Dylan, LaMaya, Shawqi
+
+9/30/2022 (150 minutes)
+catch up lagging members base file structures and start on video sec. 4, sprint 2. Thomas, Dylan, LaMaya, Shawqi
+
+10/03/2022 (150 minutes)
+finish vid. sec. 4 and start into 5, sprint 2. Thomas, Dylan, LaMaya
