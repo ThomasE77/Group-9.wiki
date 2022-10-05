@@ -22,3 +22,9 @@ catch up lagging members base file structures and start on video sec. 4, sprint 
 
 10/03/2022 (150 minutes)
 finish vid. sec. 4 and start into 5, sprint 2. Thomas, Dylan, LaMaya
+
+10/04/2022 (90 minutes)
+work on registration code, sprint 2. Thomas, Dylan, LaMaya, Shawqi
+
+10/05/2022 (60 minutes)
+write files for vid 7 and finish registration files, sprint 2. Thomas, Dylan, Lamaya, Shawqi
