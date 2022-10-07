@@ -27,4 +27,7 @@ finish vid. sec. 4 and start into 5, sprint 2. Thomas, Dylan, LaMaya
 work on registration code, sprint 2. Thomas, Dylan, LaMaya, Shawqi
 
 10/05/2022 (60 minutes)
-write files for vid 7 and finish registration files, sprint 2. Thomas, Dylan, Lamaya, Shawqi
+write files for vid 7 and finish registration files, sprint 2. Thomas, Dylan, LaMaya, Shawqi
+
+10/06/2022 (75 minutes)
+work on getting user profiles page and users interaction, sprint 2. Thomas, Dylan, LaMaya
