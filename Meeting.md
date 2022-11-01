@@ -31,3 +31,24 @@ write files for vid 7 and finish registration files, sprint 2. Thomas, Dylan, La
 
 10/06/2022 (75 minutes)
 work on getting user profiles page and users interaction, sprint 2. Thomas, Dylan, LaMaya
+
+10/10/2022 (90 minutes)
+new code structure overhaul, sprint 3. Thomas, LaMaya
+
+10/12/2022 (60 minutes)
+lab and progress checkin, sprint 3. Thomas, Dylan
+
+10/13/2022 (120 minutes)
+fixing bugs on basic structure change, sprint 3. Thomas, Dylan, Shawqi
+
+10/17/2022 (75 minutes)
+work on profile databases, sprint 3. Thomas, Dylan, LaMaya, Shawqi
+
+10/19/2022 (75 minutes)
+customize and identify major bugs, sprint 3. Thomas, Dylan, LaMaya, Shawqi
+
+10/24/2022 (105 minutes)
+research bugs and read into ci services, sprint 3. Thomas, Dylan, LaMaya, Shawqi
+
+10/26/2022 (60 minutes)
+lab, work on remaining bugs and research ci service, sprint 3. Thomas, Dylan, LaMaya, Shawqi
