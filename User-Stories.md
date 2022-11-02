@@ -6,7 +6,7 @@
 
 04 Uploading posts - The user should be able to make a post - Done
 
-05 Post feed - The user should be able to view their post and others on their timeline - High
+05 Post feed - The user should be able to view their post and others as well as shares on their timeline - High
 
 06 Like post - The user should be able to like another post - Done
 
