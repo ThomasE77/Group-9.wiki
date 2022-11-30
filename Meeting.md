@@ -52,3 +52,18 @@ research bugs and read into ci services, sprint 3. Thomas, Dylan, LaMaya, Shawqi
 
 10/26/2022 (60 minutes)
 lab, work on remaining bugs and research ci service, sprint 3. Thomas, Dylan, LaMaya, Shawqi
+
+11/2/2022 (90 minutes)
+research ci service and finish sprint 3 requirements, sprint 3. Thomas, LaMaya, Dylan, Shawqi
+
+11/3/2022 (90 minutes)
+research ci service and finish sprint 3 requirements, sprint 3. Thomas, LaMaya
+
+11/9/2022 (60 minutes)
+decide on additional functions and research, sprint 4. Thomas, LaMaya, Dylan, Shawqi
+
+11/17/2022
+research ci service, work on download and refresh functionality, sprint 4. Thomas, LaMaya, Dylan, Shawqi
+
+11/29/2022
+ci service continued, work on paperwork for sprint, work on downloads tracking, sprint 4. Thomas, LaMaya, Shawqi
