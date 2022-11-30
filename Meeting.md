@@ -62,8 +62,8 @@ research ci service and finish sprint 3 requirements, sprint 3. Thomas, LaMaya
 11/9/2022 (60 minutes)
 decide on additional functions and research, sprint 4. Thomas, LaMaya, Dylan, Shawqi
 
-11/17/2022
+11/17/2022 (150 minutes)
 research ci service, work on download and refresh functionality, sprint 4. Thomas, LaMaya, Dylan, Shawqi
 
-11/29/2022
+11/29/2022 (240 minutes)
 ci service continued, work on paperwork for sprint, work on downloads tracking, sprint 4. Thomas, LaMaya, Shawqi
